@@ -4,9 +4,9 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
+    "dev": "node init && vite",
     "optimize-images": "node scripts/optimize-images.mjs",
-    "build": "npm run optimize-images && vite build",
+    "build": "node init && npm run optimize-images && vite build",
     "lint": "eslint .",
     "preview": "vite preview"
   },
